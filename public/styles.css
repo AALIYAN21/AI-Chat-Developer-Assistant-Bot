@@ -1,0 +1,142 @@
+:root {
+    --bg: #0d1117;
+    --surface: #161b22;
+    --surface2: #1f2937;
+    --text: #d7dadc;
+    --muted: #8b949e;
+    --accent: #58a6ff;
+    --success: #43d169;
+    --error: #f85149;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: radial-gradient(circle at top, #111827 0%, var(--bg) 60%);
+    color: var(--text);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.app-shell {
+    width: min(1100px, 92%);
+    height: min(850px, 95vh);
+    background: linear-gradient(180deg, var(--surface) 0%, var(--surface2) 100%);
+    border: 1px solid rgba(255,255,255,.08);
+    border-radius: 14px;
+    overflow: hidden;
+    display: grid;
+    grid-template-rows: auto 1fr auto auto;
+    box-shadow: 0 20px 58px rgba(0,0,0,.45);
+}
+
+.app-header {
+    padding: 16px 20px;
+    border-bottom: 1px solid rgba(255,255,255,.08);
+    background: rgba(10,15,24,.88);
+}
+
+.brand {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #58a6ff;
+}
+
+.subtile {
+    color: var(--muted);
+    margin-top: 4px;
+    font-size: .9rem;
+}
+
+.chat-main {
+    padding: 18px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background: rgba(9,13,20,.88);
+}
+
+.bubble {
+    max-width: 85%;
+    word-wrap: break-word;
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,.08);
+    line-height: 1.45;
+    white-space: pre-wrap;
+}
+
+.bubble.user {
+    align-self: flex-end;
+    background: rgba(56,105,201,.22);
+    border-color: rgba(56,105,201,.4);
+}
+
+.bubble.bot {
+    align-self: flex-start;
+    background: rgba(46,50,56,.72);
+    border-color: rgba(120,150,255,.2);
+}
+
+.bubble .role {
+    font-size: 0.77rem;
+    font-weight: 700;
+    color: var(--muted);
+    margin-bottom: 6px;
+}
+
+.chat-form {
+    display: flex;
+    gap: 10px;
+    border-top: 1px solid rgba(255,255,255,.08);
+    padding: 12px;
+    background: rgba(9,12,18,.94);
+}
+
+.chat-form textarea {
+    flex: 1;
+    border: 1px solid rgba(255,255,255,.14);
+    border-radius: 10px;
+    background: #070b12;
+    color: var(--text);
+    font-size: 1rem;
+    padding: 11px;
+    resize: none;
+    min-height: 50px;
+}
+
+.chat-form button {
+    background: linear-gradient(140deg, #1d74ff, #58a6ff);
+    border: none;
+    color: #fff;
+    font-weight: 700;
+    border-radius: 10px;
+    padding: 0 20px;
+    cursor: pointer;
+    transition: filter .2s ease;
+}
+
+.chat-form button:hover {
+    filter: brightness(1.1);
+}
+
+.app-footer {
+    text-align: center;
+    padding: 10px;
+    color: var(--muted);
+    font-size: 0.8rem;
+}
+
+.status {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.75rem;
+    margin-bottom: 8px;
+}

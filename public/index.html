@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Developer Gemini Chat</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <div class="app-shell">
+        <header class="app-header">
+            <div class="brand">Dev Gemini Chat</div>
+            <div class="subtile">Dark UI for developer conversations</div>
+        </header>
+
+        <main class="chat-main" id="chat-main"></main>
+
+        <form id="chat-form" class="chat-form" autocomplete="off">
+            <textarea id="user-input" placeholder="Ask your code question..." rows="1"></textarea>
+            <button type="submit">Send</button>
+        </form>
+
+        <footer class="app-footer">Powered by Gemini API + @google/genai</footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
